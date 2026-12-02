@@ -1,14 +1,9 @@
-# LLM na Prática
+<div data-sim="jogo-llm"></div>
 
-Bem-vindo! Este é um guia interativo para entender **como funcionam os modelos de linguagem** — os "cérebros" por trás de assistentes como ChatGPT, Claude, Gemini e Llama — sem precisar saber matemática avançada nem programar.
+## O que você vai aprender aqui
 
-Cada lição tem duas partes:
+Esse jogo resume a ideia mais importante de todas: **um LLM é uma máquina de prever a próxima palavra**. Todo o resto — tokens, temperatura, RAG, fine-tuning — são formas de alimentar, ajustar ou acelerar essa previsão.
 
-1. **Explicação** curta, com exemplos do dia a dia.
-2. **Simulador**: um experimento que roda aqui mesmo, no seu navegador, para você mexer nos parâmetros e ver o que acontece.
+Cada lição é curta e tem um **simulador** para você mexer: nada de fórmulas decoradas, você aprende vendo o que acontece. Tudo roda no seu navegador; nada do que você digita sai do seu computador.
 
-> 💡 Nada do que você digitar sai do seu computador. Todos os simuladores são versões em miniatura, feitas para ensinar: eles imitam o comportamento dos modelos reais, mas em escala de brinquedo.
-
-## A trilha
-
-Siga na ordem se estiver começando do zero, ou pule direto para o tema que te interessa. As lições que você já visitou ficam marcadas com ✓.
+Siga a trilha na ordem ou pule para o tema que te interessa. As lições visitadas ficam marcadas com ✓.

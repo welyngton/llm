@@ -8,6 +8,7 @@ Guia interativo, em português, para aprender **como funcionam os modelos de lin
 
 | Lição | Simulador |
 |---|---|
+| Boas-vindas | Jogo "Pense como um LLM" |
 | O que é um LLM? | Prever a próxima palavra (modelo de bigramas) |
 | LLM vs SLM | Ajudante de escolha LLM/SLM |
 | Tokens e tokenização | Tokenizador BPE treinado ao vivo |
@@ -17,6 +18,7 @@ Guia interativo, em português, para aprender **como funcionam os modelos de lin
 | Tokens por segundo | Streaming na velocidade escolhida + calculadora por hardware |
 | Quantização | Quantização de pesos ao vivo (bits, blocos, outliers) |
 | Fine-tuning | Antes/depois do ajuste + calculadora de LoRA/QLoRA |
+| Embeddings e bancos vetoriais | Mapa de significados, busca exata vs IVF, espaço ocupado |
 | RAG | Busca TF-IDF + montagem do prompt aumentado |
 | Prompt, RAG ou fine-tuning? | — |
 | Glossário e Quiz | Quiz de revisão |

@@ -17,7 +17,7 @@
 
 1. **Dividir** os documentos em pedaços (*chunks*), por exemplo de 200 a 1.000 tokens.
 2. Transformar cada pedaço num **embedding**: um vetor de números que representa o *significado* do texto. Textos com significados parecidos geram vetores próximos.
-3. Guardar os vetores num **banco vetorial**.
+3. Guardar os vetores num **banco vetorial** (veja a [lição sobre bancos vetoriais](#/bancos-vetoriais)).
 
 **A cada pergunta:**
 
@@ -28,7 +28,7 @@
 
 <div data-sim="rag"></div>
 
-> No simulador usamos **TF-IDF** (contagem de palavras importantes) no lugar de embeddings, para tudo rodar instantaneamente no navegador. O fluxo é o mesmo, mas ele não entende sinônimos — pergunte "Posso levar meu cachorro?" e veja a busca falhar, mesmo existindo um documento sobre animais de estimação. Embeddings reais resolvem exatamente isso.
+> No simulador usamos **TF-IDF** (contagem de palavras importantes) no lugar de embeddings, para tudo rodar instantaneamente no navegador. O fluxo é o mesmo, mas ele não entende sinônimos — pergunte "Posso levar meu cachorro?" e veja a busca falhar, mesmo existindo um documento sobre animais de estimação. Embeddings reais resolvem exatamente isso — experimente a mesma ideia no [simulador de banco vetorial](#/bancos-vetoriais).
 
 ## Dicas para um bom RAG
 

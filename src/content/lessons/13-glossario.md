@@ -2,15 +2,21 @@
 
 **Alucinação** — quando o modelo gera uma informação falsa com aparência de verdadeira.
 
+**ANN** — *Approximate Nearest Neighbors*: busca de vizinhos aproximada, muito mais rápida que comparar com todos os vetores.
+
 **Atenção** — mecanismo do Transformer que permite a cada token "olhar" para os outros e pesar quais importam mais.
 
 **Batch (lote)** — várias requisições processadas juntas para aproveitar melhor o hardware.
+
+**Banco vetorial** — banco de dados que guarda embeddings e encontra os mais parecidos com uma consulta.
 
 **BPE** — *Byte Pair Encoding*, algoritmo que cria o vocabulário de tokens juntando os pares mais frequentes.
 
 **Chunk** — pedaço de documento indexado no RAG.
 
 **Destilação** — treinar um modelo pequeno (aluno) para imitar um grande (professor).
+
+**Similaridade de cosseno** — medida de quão parecidos são dois vetores, pelo ângulo entre eles.
 
 **Embedding** — vetor de números que representa o significado de um texto.
 
@@ -20,7 +26,11 @@
 
 **GGUF** — formato de arquivo popular para modelos quantizados que rodam em CPU e notebooks.
 
+**HNSW** — índice vetorial em forma de grafo, o mais usado em bancos vetoriais.
+
 **Inferência** — usar o modelo já treinado para gerar respostas (o oposto de treinar).
+
+**IVF** — índice vetorial que agrupa vetores em clusters e só procura nos mais próximos.
 
 **Janela de contexto** — máximo de tokens que o modelo considera de uma vez.
 
@@ -45,6 +55,8 @@
 **RAG** — *Retrieval-Augmented Generation*: buscar documentos e colocá-los no prompt.
 
 **SLM** — *Small Language Model*, modelo de linguagem pequeno.
+
+**Recall** — em busca vetorial, a fração dos resultados exatos que a busca aproximada encontrou.
 
 **Softmax** — função que transforma logits em probabilidades que somam 1.
 

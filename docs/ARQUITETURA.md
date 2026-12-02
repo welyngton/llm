@@ -44,6 +44,8 @@ Padrão usado em todas as views: o estado fica em variáveis locais, e uma funç
 | Memória | Fórmulas de pesos e KV cache | Configurações "típicas", não de um modelo real; folga fixa de 10% |
 | Tokens/s | Limite por banda de memória | Eficiência fixa de 70%; ignora prefill, batch, etc. |
 | Quantização | Quantização simétrica absmax por bloco | Métodos reais (GPTQ, AWQ, k-quants) são mais sofisticados |
+| Banco vetorial | Cosseno, k-NN, índice IVF, recall | Embedding de 8 dimensões com nomes (léxico manual); clusters = tema dominante |
+| Jogo da página inicial | Ideia de distribuição do próximo token | Probabilidades ilustrativas escritas à mão |
 | RAG | Fluxo completo: indexar → buscar → montar prompt | TF-IDF no lugar de embeddings; nenhum LLM gera a resposta |
 
 ## Estilos

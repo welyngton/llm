@@ -77,6 +77,20 @@ export const QUESTIONS: Question[] = [
     lesson: 'fine-tuning',
   },
   {
+    question: 'O que um banco vetorial faz de diferente de uma busca por palavras?',
+    options: ['Guarda textos compactados', 'Encontra itens com significado parecido, mesmo sem palavras em comum', 'Treina o LLM com os documentos', 'Traduz os documentos'],
+    answer: 1,
+    explanation: 'Ele compara embeddings (vetores de significado), então "cão" encontra "cachorro".',
+    lesson: 'bancos-vetoriais',
+  },
+  {
+    question: 'Por que bancos vetoriais usam índices aproximados (IVF, HNSW)?',
+    options: ['Para ficarem mais precisos', 'Para buscar em milhões de vetores rápido, aceitando perder um resultado ou outro', 'Porque vetores não podem ser comparados exatamente', 'Para gerar embeddings'],
+    answer: 1,
+    explanation: 'Comparar com todos os vetores é exato mas lento; índices ANN trocam um pouco de recall por muita velocidade.',
+    lesson: 'bancos-vetoriais',
+  },
+  {
     question: 'Você quer que o modelo responda sobre documentos internos atualizados toda semana. A técnica mais indicada é…',
     options: ['RAG', 'Treinar um modelo do zero', 'Diminuir o top-p', 'Usar um SLM sem nenhuma adaptação'],
     answer: 0,

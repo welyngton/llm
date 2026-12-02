@@ -33,7 +33,8 @@ export function lessonPage(lesson: Lesson): HTMLElement {
   return h(
     'div',
     {},
-    h('p', { class: 'breadcrumb' }, lesson.section, ` · lição ${i + 1} de ${LESSONS.length}`),
+    // A página inicial abre direto no jogo, sem "migalhas" acima dele.
+    lesson.slug === 'inicio' ? null : h('p', { class: 'breadcrumb' }, lesson.section, ` · lição ${i + 1} de ${LESSONS.length}`),
     article,
     h(
       'nav',
