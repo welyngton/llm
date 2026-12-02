@@ -1,0 +1,23 @@
+{
+  "name": "llm-aprendiz",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Aplicação educativa (100% no navegador) que explica LLMs, SLMs, tokens, RAG, fine-tuning, quantização e mais, com simuladores interativos.",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run"
+  },
+  "license": "MIT",
+  "devDependencies": {
+    "typescript": "^5.9.3",
+    "vite": "^7.3.8",
+    "vitest": "^3.2.7"
+  },
+  "dependencies": {
+    "marked": "^16.4.2"
+  }
+}
